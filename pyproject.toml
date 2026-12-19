@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cas-rn-check"
+version = "0.1.0"
+description = "Check one saved CAS Registry Number by its published remainder."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["cas", "registry-number", "check-digit", "remainder", "identifier", "offline", "validator"]
+
+[project.scripts]
+cas-rn-check = "cas_rn_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/cas-rn-check"
+Issues = "https://github.com/bde-labs/cas-rn-check/issues"
+
+[tool.setuptools]
+packages = ["cas_rn_check"]
